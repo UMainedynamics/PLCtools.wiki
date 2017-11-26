@@ -15,13 +15,13 @@ First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to
 
 Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
 
-![Open PlotPLC](https://github.com/NWRichmond/PLCtools/blob/master/images/OpenPlotPLC.png)
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenPlotPLC.png]]
 
 One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the _Setup_ section.
 
 ## How do I get started? 
 
-![Open Demo Data](https://github.com/NWRichmond/PLCtools/blob/master/images/OpenDemoData.png)
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenDemoData.png]]
 
 ## What if I encounter problems with PLCtools?
 
