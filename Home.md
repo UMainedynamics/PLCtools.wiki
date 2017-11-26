@@ -5,7 +5,7 @@ PLCtools is a collection of MATLAB tools which allow you to dig into the data pr
 You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, and the MATLAB Image Processing Toolbox.
 
 ## How do I get PLCtools on my machine?
-First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to the [Code](https://github.com/NWRichmond/PLCtools/code) section of this repository and clone the PLCtools code to your machine using GitHub Desktop:
+First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to the [Code](https://github.com/NWRichmond/PLCtools) section of this repository and clone the PLCtools code to your machine using GitHub Desktop:
 
 ![Clone PLCtools using GitHub Desktop](http://wiki.geodynamics.umaine.edu/nwr/plctools/GitHubCloneInDesktop.png)
 
