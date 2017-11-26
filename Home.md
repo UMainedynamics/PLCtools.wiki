@@ -11,6 +11,10 @@ Here, the 2nd invariant of the deviatoric stress tensor is visualized (left pane
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleGradientPlot.png]]
 
+We can now zoom in on the gradient subplot and use the Data Cursor to display the 2nd invariant stress value (Pa) for any pixel of our choosing:
+
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleGradientPlotDataCursor.png]]
+
 ### Example 2: 
 Let's take the line of cross section from the gradient field in Example 1 and compare the stress from this example to similar polyphase aggregates as calculated in PLC (here, frequency between peaks is the changing variable):
 
