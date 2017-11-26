@@ -3,7 +3,7 @@ PLCtools is a collection of MATLAB tools which allow you to dig into the data pr
 
 ## What can PlotPLC do that the PLC GUI cannot?
 
-The PLC GUI is able to visualize many types of stress, strain, etc. in polyphase aggregates, but offers little flexibility in how this data is visualized and accessed by the user. PlotPLC extends the functionality of the PLC toolbox by tapping into the data structure created by PLC toolbox.
+The PLC GUI is able to visualize many types of stress, strain, etc. in polyphase aggregates, but offers little flexibility in how this data is accessed by the user for post-processing calculations or custom figures. PlotPLC extends the functionality of the PLC toolbox by tapping into the data structure created by PLC toolbox. This allows the user to readily compare the results of batch PLC results, which makes sensitivity analysis a snap.
 
 ## What do I need to run PLCtools?
 You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, and the MATLAB Image Processing Toolbox.
