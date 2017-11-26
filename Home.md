@@ -17,7 +17,7 @@ Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenPlotPLC.png]]
 
-One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the _Setup_ section.
+One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the **Setup** section.
 
 ## How do I get started?
 
