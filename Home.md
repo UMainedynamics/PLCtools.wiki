@@ -12,7 +12,7 @@ Here, the 2nd invariant of the deviatoric stress tensor is visualized (left pane
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleGradientPlot.png]]
 
 ### Example 2: 
-Let's take the line of cross section from the gradient field in Example 1 and compare the stress from this example to similar polyphase aggregates (here, frequency between peaks is the changing variable):
+Let's take the line of cross section from the gradient field in Example 1 and compare the stress from this example to similar polyphase aggregates as calculated in PLC (here, frequency between peaks is the changing variable):
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleCrossSectionPlot.png]]
 
