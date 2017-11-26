@@ -16,6 +16,8 @@ Let's take the line of cross section from the gradient field in Example 1 and co
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleCrossSectionPlot.png]]
 
+You are free to change or add to the default plots. PLCtools gives you the flexibility to perform all sorts of calculations on your PLC results; how you visualize them is entirely up to you. MATLAB offers [rich plotting options](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html) which allow you to visualize PLC data at publication-level quality,
+
 ## What do I need to run PLCtools?
 You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, and the MATLAB Image Processing Toolbox.
 
