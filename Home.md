@@ -21,7 +21,7 @@ One of the advantages of using a MATLAB Live script is that it enables formatted
 
 ## How do I get started? 
 
-![Open Demo Data](http://wiki.geodynamics.umaine.edu/nwr/plctools/OpenPlotPLC.png)
+![Open Demo Data](http://wiki.geodynamics.umaine.edu/nwr/plctools/OpenDemoData.png)
 
 ## What if I encounter problems with PLCtools?
 
