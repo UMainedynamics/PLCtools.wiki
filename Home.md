@@ -21,7 +21,7 @@ One of the advantages of using a MATLAB Live script is that it enables formatted
 
 ## How do I get started?
 
-Once you've opened PlotPLC.mlx in MATLAB, click **Run All** in the Live Editor section. This will trigger a prompt asking you the location of your PLC data. If you just want to become familiar with the basic features of PlotPLC, you can select the PLC data in the the Demo Data directory:
+Once you've opened PlotPLC.mlx in MATLAB, click **Run All** in the Live Editor section. This will trigger a prompt asking you the location of your PLC data. If you just want to become familiar with the basic features of PlotPLC, you can navigate to the **Demo Data** directory of the cloned repository and choose **Select Folder**:
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenDemoData.png]]
 
