@@ -7,7 +7,13 @@ The PLC GUI is able to visualize many types of stress and strain fields in polyp
 
 ### Example 1: Visualizing the Gradient of a Stress Field
 
+Here, the 2nd invariant of the deviatoric stress tensor is visualized (left panel) and compared to its gradient (right panel). Notice that a line of cross section is placed across a region of interest - this will become important in Example 2. 
+
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleGradientPlot.png]]
+
+### Example 2: Let's take the line of cross section from the gradient field in Example 1 and compare the stress from this example to similar polyphase aggregates (here, frequency between peaks is the changing variable):
+
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/SampleCrossSectionPlot.png]]
 
 ## What do I need to run PLCtools?
 You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, and the MATLAB Image Processing Toolbox.
