@@ -1,6 +1,10 @@
 # **Welcome to the PLCtools wiki**
 PLCtools is a collection of MATLAB tools which allow you to dig into the data produced by the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/) to perform sophisticated visual and quantitative analysis through a [MATLAB Live](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-live-script.html) script interface.
 
+## What can PlotPLC do that the PLC GUI cannot?
+
+The PLC GUI is able to visualize many types of stress, strain, etc. in polyphase aggregates, but offers little flexibility in how this data is visualized and accessed by the user. PlotPLC extends the functionality of the PLC toolbox by tapping into the data structure created by PLC toolbox.
+
 ## What do I need to run PLCtools?
 You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, and the MATLAB Image Processing Toolbox.
 
@@ -14,6 +18,10 @@ Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
 ![Open PlotPLC](http://wiki.geodynamics.umaine.edu/nwr/plctools/OpenPlotPLC.png)
 
 One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the _Setup_ section.
+
+## How do I get started? 
+
+![Open Demo Data](http://wiki.geodynamics.umaine.edu/nwr/plctools/OpenDemoData.png)
 
 ## What if I encounter problems with PLCtools?
 
