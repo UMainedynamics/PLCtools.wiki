@@ -11,7 +11,6 @@ You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine
 ## How do I get PLCtools on my machine?
 First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to the [Code](https://github.com/NWRichmond/PLCtools) section of this repository and clone the PLCtools code to your machine using GitHub Desktop:
 
-![Clone PLCtools using GitHub Desktop](https://github.com/NWRichmond/PLCtools/tree/master/images/GitHubCloneInDesktop.png)
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/GitHubCloneInDesktop.png]]
 
 Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
