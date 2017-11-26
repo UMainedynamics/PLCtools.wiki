@@ -12,17 +12,17 @@ You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine
 First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to the [Code](https://github.com/NWRichmond/PLCtools) section of this repository and clone the PLCtools code to your machine using GitHub Desktop:
 
 ![Clone PLCtools using GitHub Desktop](https://github.com/NWRichmond/PLCtools/tree/master/images/GitHubCloneInDesktop.png)
-[[https://github.com/NWRichmond/PLCtools/tree/master/images/GitHubCloneInDesktop.png]]
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/GitHubCloneInDesktop.png]]
 
 Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
 
-![Open PlotPLC](https://github.com/NWRichmond/PLCtools/tree/master/images/OpenPlotPLC.png)
+![Open PlotPLC](https://github.com/NWRichmond/PLCtools/blob/master/images/OpenPlotPLC.png)
 
 One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the _Setup_ section.
 
 ## How do I get started? 
 
-![Open Demo Data](https://github.com/NWRichmond/PLCtools/tree/master/images/OpenDemoData.png)
+![Open Demo Data](https://github.com/NWRichmond/PLCtools/blob/master/images/OpenDemoData.png)
 
 ## What if I encounter problems with PLCtools?
 
