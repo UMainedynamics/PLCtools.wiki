@@ -1,5 +1,6 @@
 ## What do I need to run PLCtools?
-You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, and the MATLAB Image Processing Toolbox.
+You need a working version of the [Power Law Creep (PLC) toolbox](https://umaine.edu/mecheng/vel/software/plc_toolbox/), MATLAB R2016a or higher, the MATLAB Image Processing Toolbox, and the MATLAB Curve Fitting Toolbox.
+
 
 ## How do I get PLCtools on my machine?
 First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to the [Code](https://github.com/NWRichmond/PLCtools) section of this repository and clone the PLCtools code to your machine using GitHub Desktop:
@@ -11,6 +12,7 @@ Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenPlotPLC.png]]
 
 One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the **Setup** section.
+
 
 ## How do I get started?
 
