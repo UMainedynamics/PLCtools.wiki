@@ -30,6 +30,8 @@ When in the directory where the results of a PLC run are stored (wherever the Yo
 
 An important concept in Object-Oriented Programming is the idea that objects created from classes have properties (things) and methods (actions) associated with them. To get a full list of the parameters and methods native to the PLCobject class, type `doc PLCobject` in the MATLAB Command Window. But first, let's use some of the included demo data, StarTest01, as an example of how to create an object, access its properties, and then use the object's methods to access new properties. First, let's navigate to the StarTest01 directory (PLCtools/DEMO_DATA/StarTest01) where the PLC results are saved as StarTest01.mat:
 
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/StarTestCurrentFolder.png]]
+
 From this directory, we can make a new object (let's call it "star") in which we are querying the stress field at the first temperature interval, the second stress-strain interval, and with a k-value of 10, which corresponds to the 2nd invariant of the deviatoric stress tensor.
 
 `>> star = PLCobject('Stress',1,2,'kValue',10);`
@@ -39,6 +41,8 @@ One of the properties of objects created with the PLCobject class is a field cal
 `>> myFig = figure;`
 
 `>> star.plot(myFig,star.results);`
+
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/StarPlot01.png]]
 
 Here, we use the "plot" method of the PLCobject class. The "plot" method takes a figure handle and the target data as input arguments and creates a plot of the target data, which in this case are the results stored in `star.results`. If you want to learn more about the "plot" method of the PLCobject class, you can type `doc PLCobject.plot` to see documentation and examples.
 
@@ -73,5 +77,7 @@ This confirms that the CalculateGradient method successfully calculated the grad
 `>> myGradientFig = figure;`
 
 `>> star.plot(myGradientFig,star.results_gradient);`
+
+[[https://github.com/NWRichmond/PLCtools/blob/master/images/StarGradientPlot01.png]]
 
 For more information about Object-Oriented Programming in MATLAB, see the MATLAB article [Why Use Object-Oriented Design](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html).
