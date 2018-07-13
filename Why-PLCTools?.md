@@ -1,0 +1,3 @@
+## What can PLCtools do that the PLC GUI cannot?
+
+The PLC GUI is able to visualize many types of stress and strain fields in polyphase aggregates, but offers little flexibility in how this data is accessed by the user for post-processing calculations or custom figures. PLCtools extends the functionality of the PLC toolbox by tapping into the data structure created by PLC toolbox. This allows the user to readily compare the results of batch PLC results, which makes sensitivity analysis a snap.
