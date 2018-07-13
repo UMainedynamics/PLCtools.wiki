@@ -34,12 +34,12 @@ From this directory, we can make a new object (let's call it "star") in which we
 
 `>> star = PLCobject('Stress',1,2,'kValue',10);`
 
-One of the properties of objects created with the PLCobject class is a field called 'results' - these are the data associated with the parameters selected during creation of the object. Let's see what the results (in this case, the 2nd invariant of the deviatoric stress tensor) look like using dot notation, an Object-Oriented Programming convention in which properties are accessed via (object.property):
+One of the properties of objects created with the PLCobject class is a field called 'results' - these are the data associated with the parameters selected during creation of the object. Let's see what the results (in this case, the 2nd invariant of the deviatoric stress tensor) look like using dot notation, an Object-Oriented Programming convention in which properties are accessed via (`object.property`):
 
 `>> myFig = figure;`
 
 `>> star.plot(myFig,star.results);`
 
-Here, we use the "plot" method of the PLCobject class.
+Here, we use the "plot" method of the PLCobject class. The "plot" method takes a figure handle and the target data as input arguments and creates a plot of the target data, which in this case are the results stored in `star.results`.
 
 Every object created using the PLCobject class will have certain properties which we refer to using dot notation. For instance, if we create an object called "myObject" using the PLCobject class, one of the properties is has is "results" - this can be referenced as `myObject.results` .
