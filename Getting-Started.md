@@ -71,4 +71,5 @@ Let's take another look at the variable 'grad' to determine if it's been populat
 This confirms that the CalculateGradient method successfully calculated the gradient, which can now be plotted using the plot method: 
 
 `>> myGradientFig = figure;`
+
 `>> star.plot(myGradientFig,star.results_gradient);`
