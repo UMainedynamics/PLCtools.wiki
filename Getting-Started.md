@@ -73,3 +73,5 @@ This confirms that the CalculateGradient method successfully calculated the grad
 `>> myGradientFig = figure;`
 
 `>> star.plot(myGradientFig,star.results_gradient);`
+
+For more information about Object-Oriented Programming in MATLAB, see the MATLAB article [Why Use Object-Oriented Design](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html).
