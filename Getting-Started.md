@@ -40,6 +40,35 @@ One of the properties of objects created with the PLCobject class is a field cal
 
 `>> star.plot(myFig,star.results);`
 
-Here, we use the "plot" method of the PLCobject class. The "plot" method takes a figure handle and the target data as input arguments and creates a plot of the target data, which in this case are the results stored in `star.results`.
+Here, we use the "plot" method of the PLCobject class. The "plot" method takes a figure handle and the target data as input arguments and creates a plot of the target data, which in this case are the results stored in `star.results`. If you want to learn more about the "plot" method of the PLCobject class, you can type `doc PLCobject.plot` to see documentation and examples.
 
-Every object created using the PLCobject class will have certain properties which we refer to using dot notation. For instance, if we create an object called "myObject" using the PLCobject class, one of the properties is has is "results" - this can be referenced as `myObject.results` .
+Let's take this one step further by plotting the gradient of the 2nd invariant of the deviatoric stress tensor. Our object, star, has a property called 'results_gradient' which we may assign to a new variable, grad:
+
+`>> grad = star.results_gradient;`
+
+There is a problem, though - `grad` is an empty array:
+
+`>> sprintf('The variable grad is type %s with dimensions: %i by %i',class(grad),size(grad))`
+
+`ans =`
+
+    `'The variable grad is type double with dimensions: 0 by 0'`
+
+To populate star.results_gradient, we must first use the `CalculateGradient` method. This is accomplished by redefining the object using the CalculateGradient method:
+
+`>> star = star.CalculateGradient;`
+
+Let's take another look at the variable 'grad' to determine if it's been populated with data:
+
+`>> grad = star.results_gradient;`
+
+`>> sprintf('The variable grad is type %s with dimensions: %i by %i',class(grad),size(grad))`
+
+`ans =`
+
+    `'The variable grad is type double with dimensions: 119 by 150'`
+
+This confirms that the CalculateGradient method successfully calculated the gradient, which can now be plotted using the plot method: 
+
+`>> myGradientFig = figure;`
+`>> star.plot(myGradientFig,star.results_gradient);`
