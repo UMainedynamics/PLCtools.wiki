@@ -18,4 +18,11 @@ PlotPLC.mlx uses a combination of formatted text and code to demonstrate the com
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenDemoData.png]]
 
-Note that normally, you would select the **Auto Saves** directory where your PLC results are normally saved.
+## Working with the PLCobject class (object-oriented programming)
+The PlotPLC.mlx demo is a good first exposure to PLCTools, but in most cases, it will make sense to leverage PLCTools from a regular MATLAB (.m) file or from the MATLAB Command Window. For users coming from an imperative programming background without exposure to object-oriented programming, the following examples should help to illustrate:
+1. Why PLCTools uses an object-oriented approach
+2. How to access the parameters and data transformations associated with the PLCobject class
+
+When tapping into the data produced by PLC, there are many variables which are accessible, but presenting those variables to the end user may invite confusion. Rather than using a litany of variables, the PLCobject class taps into the data produced by PLC and allows clean and simple access to the most important data and data transformations.
+
+### Creating an instance of a PLCobject
