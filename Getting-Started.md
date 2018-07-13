@@ -28,11 +28,9 @@ When tapping into the data produced by PLC, there are many variables which are a
 ### Creating a PLCTools object / an instance of the PLCobject class
 When in the directory where the results of a PLC run are stored (wherever the YourProjectName.mat file is saved, which should be in the 'PLCToolboxV06_64bit/Auto Saves/YourProjectName' directory), you can create a new object from the PLCobject class which will target the data at the temperature interval, stress-strain interval, and (if using 'Stress' or 'Strain' as the parameter of interest) the K-Value associated with the type of stress or strain you're interested in querying.
 
-An important concept in Object-Oriented Programming is the idea that objects created from classes have properties (things) and methods (actions) associated with them. Let's use some of the included demo data, StarTest01, as an example of how to create an object, access its properties, and then use the object's methods to access new properties:
+An important concept in Object-Oriented Programming is the idea that objects created from classes have properties (things) and methods (actions) associated with them. To get a full list of the parameters and methods native to the PLCobject class, type `doc PLCobject` in the MATLAB Command Window. But first, let's use some of the included demo data, StarTest01, as an example of how to create an object, access its properties, and then use the object's methods to access new properties. First, let's navigate to the StarTest01 directory (PLCtools/DEMO_DATA/StarTest01) where the PLC results are saved as StarTest01.mat:
 
-First, let's navigate to the StarTest01 directory (PLCtools/DEMO_DATA/StarTest01) where the PLC results are saved as StarTest01.mat:
-
-From this directory, we can make a new object (let's call it "star") in which we are querying the Stress field at the first temperature interval, the second stress-strain interval, and with a k-value of 10, which corresponds to the 2nd invariant of the deviatoric stress tensor.
+From this directory, we can make a new object (let's call it "star") in which we are querying the stress field at the first temperature interval, the second stress-strain interval, and with a k-value of 10, which corresponds to the 2nd invariant of the deviatoric stress tensor.
 
 `>> star = PLCobject('Stress',1,2,'kValue',10);`
 
@@ -43,7 +41,5 @@ Let's see what the results (in this case, the 2nd invariant of the deviatoric st
 `>> star.plot(myFig,star.results);`
 
 Here, we use the "plot" method of the PLCobject class.
-
-To get a full list of the parameters and methods native to the PLCobject class, type `doc PLCobject` in the MATLAB Command Window.
 
 Every object created using the PLCobject class will have certain properties which we refer to using dot notation. For instance, if we create an object called "myObject" using the PLCobject class, one of the properties is has is "results" - this can be referenced as `myObject.results` .
