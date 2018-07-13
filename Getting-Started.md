@@ -34,6 +34,4 @@ From this directory, we can make a new object (let's call it "star")
 
 `star = PLCobject('Stress',1,2,'kValue',10);`
 
-To get a full list of the parameters and methods native to the PLCobject class, type in:
-`doc PLCobject`
-in the MATLAB Command Window.
+To get a full list of the parameters and methods native to the PLCobject class, type `doc PLCobject` in the MATLAB Command Window.
