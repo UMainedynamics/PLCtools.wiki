@@ -27,4 +27,13 @@ When tapping into the data produced by PLC, there are many variables which are a
 
 ### Creating a PLCTools object / an instance of the PLCobject class
 When in the directory where the results of a PLC run are stored (wherever the YourProjectName.mat file is saved, which should be in the 'PLCToolboxV06_64bit/Auto Saves/YourProjectName' directory), you can create a new object from the PLCobject class which will target the data at the temperature interval, stress-strain interval, and (if using 'Stress' or 'Strain' as the parameter of interest) the K-Value associated with the type of stress or strain you're interested in querying. Let's use some of the included demo data, StarTest01, as an example:
-`plc = PLCobject('Stress',1,2,'kValue',10);`
+
+First, let's navigate to the StarTest01 directory (PLCtools/DEMO_DATA/StarTest01) where the PLC results are saved as StarTest01.mat:
+
+From this directory, we can make a new object (let's call it "star")
+
+`star = PLCobject('Stress',1,2,'kValue',10);`
+
+To get a full list of the parameters and methods native to the PLCobject class, type in:
+`doc PLCobject`
+in the MATLAB Command Window.
