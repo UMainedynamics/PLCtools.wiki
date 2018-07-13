@@ -25,4 +25,6 @@ The PlotPLC.mlx demo is a good first exposure to PLCTools, but in most cases, it
 
 When tapping into the data produced by PLC, there are many variables which are accessible, but presenting those variables to the end user may invite confusion. Rather than using a litany of variables, the PLCobject class taps into the data produced by PLC and allows clean and simple access to the most important data and data transformations.
 
-### Creating an instance of a PLCobject
+### Creating a PLCTools object / an instance of the PLCobject class
+When in the directory where the results of a PLC run are stored (wherever the YourProjectName.mat file is saved, which should be in the 'PLCToolboxV06_64bit/Auto Saves/YourProjectName' directory), you can create a new object from the PLCobject class which will target the data at the temperature interval, stress-strain interval, and (if using 'Stress' or 'Strain' as the parameter of interest) the K-Value associated with the type of stress or strain you're interested in querying. Let's use some of the included demo data, StarTest01, as an example:
+`plc = PLCobject('Stress',1,2,'kValue',10);`
