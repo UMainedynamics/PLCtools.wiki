@@ -34,7 +34,7 @@ From this directory, we can make a new object (let's call it "star") in which we
 
 `>> star = PLCobject('Stress',1,2,'kValue',10);`
 
-Let's see what the results (in this case, the 2nd invariant of the deviatoric stress tensor) look like:
+One of the properties of objects created with the PLCobject class is a field called 'results' - these are the data associated with the parameters selected during creation of the object. Let's see what the results (in this case, the 2nd invariant of the deviatoric stress tensor) look like using dot notation, an Object-Oriented Programming convention in which properties are accessed via (object.property):
 
 `>> myFig = figure;`
 
