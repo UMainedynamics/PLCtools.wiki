@@ -7,16 +7,14 @@ First, download [GitHub Desktop](https://desktop.github.com/). Then, navigate to
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/GitHubCloneInDesktop.png]]
 
+
+## How do I get started?
+
 Once you've cloned the repository, open the MATLAB Live script PlotPLC.mlx:
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenPlotPLC.png]]
 
-One of the advantages of using a MATLAB Live script is that it enables formatted text to be used to explain the code. In PlotPLC.mlx, the code is explained throughout the **Setup** section.
-
-
-## How do I get started?
-
-Once you've opened PlotPLC.mlx in MATLAB, click **Run All** in the Live Editor section. This will trigger a prompt asking you the location of your PLC data. If you just want to become familiar with the basic features of PlotPLC, you can navigate to the **Demo Data** directory of the cloned repository and choose **Select Folder**:
+PlotPLC.mlx uses a combination of formatted text and code to demonstrate the commands used in PLCTools. Once you've opened PlotPLC.mlx in MATLAB, click **Run All** or (depending on your MATLAB version) **Run** in the Live Editor section. This will trigger a prompt asking you to define the location of the PLC demo data:
 
 [[https://github.com/NWRichmond/PLCtools/blob/master/images/OpenDemoData.png]]
 
